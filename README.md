@@ -10,9 +10,20 @@ A hands-on thermite minigame for FiveM. No clicking a progress bar: the player *
 - Every word in `config.lua`, so it's easy to translate
 - Sits off to the side by default so players can watch their character work (theme, size, position and dim in the config)
 - `/thermitetest` command to try it anywhere
+- Light: 0.00 ms in resmon, idle and with the minigame open
 - Free. Made by KioZyxx.
 
-![preview](preview.gif)
+[![Thermite minigame preview](preview.gif)](https://youtu.be/kTwEKecKMbU)
+
+**[Watch the full video on YouTube](https://youtu.be/kTwEKecKMbU)**
+
+## Screenshots
+
+| 1. Place the charges | 2. Light the fuse |
+|---|---|
+| ![Place the charges](media/thermite_2_place_the_charges.jpg) | ![Light the fuse](media/thermite_3_light_the_fuse.jpg) |
+| **3. Control the burn** | **Your character does it too** |
+| ![Control the burn](media/thermite_1_control_the_burn.jpg) | ![Shield your eyes](media/thermite_4_shield_your_eyes.jpg) |
 
 ## Install
 
