@@ -3,7 +3,7 @@ game 'gta5'
 lua54 'yes'
 
 name 'kio_thermite'
-author 'KIO Labs'
+author 'KioZyxx'
 description 'Thermite minigame: place the charges, light the fuse, control the burn. Standalone. Start() returns true (open), false (failed) or nil (backed out).'
 version '1.1.0'
 repository 'https://github.com/KioLabs/kio_thermite'

@@ -10,7 +10,7 @@ A hands-on thermite minigame for FiveM. No clicking a progress bar: the player *
 - Every word in `config.lua`, so it's easy to translate
 - Sits off to the side by default so players can watch their character work (theme, size, position and dim in the config)
 - `/thermitetest` command to try it anywhere
-- Free. Made by KIO Labs for Nior City RP.
+- Free. Made by KioZyxx.
 
 ![preview](preview.gif)
 
@@ -89,7 +89,7 @@ CreateThread(function()
 end)
 ```
 
-On Nior City we keep the fallback to the old minigame in case this resource isn't running:
+To fall back to your old minigame when this resource isn't running:
 
 ```lua
 local r
@@ -111,5 +111,5 @@ Everything is in `config.lua`: presets, the default preset, the character animat
 
 Free to use on any server, and free to edit for your own server. Don't resell it or re-upload it as your own. See `LICENSE`.
 
-Made by **KIO Labs**. Latest version: https://github.com/KioLabs/kio_thermite/releases
+Made by **KioZyxx**. Latest version: https://github.com/KioLabs/kio_thermite/releases
 Follow for more releases: https://x.com/KioZyxx
